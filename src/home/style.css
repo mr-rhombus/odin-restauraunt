@@ -1,4 +1,26 @@
 .home-img {
   display: flex;
   justify-content: center;
+  margin-bottom: 50px;
+}
+
+.home-card {
+  width: 80%;
+}
+
+blockquote p {
+  font-style: italic;
+}
+
+.quote-author {
+  text-align: right;
+  margin-right: 60px;
+}
+
+blockquote p::before {
+  content: "\201C";
+}
+
+blockquote p::after {
+  content: "\201D";
 }
