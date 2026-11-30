@@ -1,4 +1,5 @@
 import bannerImg from "../../assets/sleep_banner.png";
+import "./style.css";
 
 import { faker } from "@faker-js/faker";
 
