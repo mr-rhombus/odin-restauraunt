@@ -4,6 +4,7 @@ import "./style.css";
 const contentDiv = document.querySelector(".content");
 
 function render() {
+  // "Hero" img
   const imgDiv = document.createElement("div");
   imgDiv.classList.add("home-img");
   const imgEl = document.createElement("img");
@@ -11,6 +12,7 @@ function render() {
   imgDiv.appendChild(imgEl);
   contentDiv.appendChild(imgDiv);
 
+  // Description and attestation
   const descriptionDiv = document.createElement("div");
   descriptionDiv.classList.add("home-card");
 
@@ -32,6 +34,10 @@ function render() {
   attestation.appendChild(bq);
   attestation.appendChild(bqSource);
   descriptionDiv.appendChild(attestation);
+
+  // Locations
+
+  // Hours
 }
 
 export { render };
