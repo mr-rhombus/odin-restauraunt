@@ -1,5 +1,5 @@
-import { render as renderHome } from "./home.js";
-import { render as renderNav } from "./nav.js";
+import { render as renderHome } from "./home/home.js";
+import { render as renderNav } from "./nav/nav.js";
 
 renderNav();
 renderHome();

@@ -1,4 +1,4 @@
-import bannerImg from "../assets/sleep_banner.png";
+import bannerImg from "../../assets/sleep_banner.png";
 
 import { faker } from "@faker-js/faker";
 
