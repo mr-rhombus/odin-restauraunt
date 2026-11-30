@@ -20,7 +20,6 @@ button {
   font-size: 1.6rem;
 }
 
-button:hover,
-button:active {
+button:hover {
   background-color: #eff2f2;
 }
