@@ -37,7 +37,7 @@ function render() {
 
   // Locations
   const locationsDiv = document.createElement("div");
-  locationsDiv.classList.add("home-card", "flex-col", "locations");
+  locationsDiv.classList.add("home-card", "flex-col", "margin-sm");
   const locHdr = document.createElement("h2");
   locHdr.textContent = "Locations";
   locationsDiv.appendChild(locHdr);
@@ -64,6 +64,24 @@ function render() {
   locationsDiv.appendChild(loc2);
 
   // Hours
+  const hrsDiv = document.createElement("div");
+  hrsDiv.classList.add("home-card", "margin-sm");
+  contentDiv.appendChild(hrsDiv);
+
+  const hrsHdr = document.createElement("h2");
+  hrsHdr.textContent = "Hours of Slumber";
+  hrsDiv.appendChild(hrsHdr);
+
+  const weekdayHrs = document.createElement("p");
+  weekdayHrs.classList.add("margin-sm");
+  weekdayHrs.textContent =
+    "Mon - Fri: Literally always, good luck chowing with bro";
+  hrsDiv.appendChild(weekdayHrs);
+  const weekendHrs = document.createElement("p");
+  weekendHrs.classList.add("margin-sm");
+  weekendHrs.textContent =
+    "Sat - Sun: Lol you thought this would be different?";
+  hrsDiv.appendChild(weekendHrs);
 }
 
 export { render };

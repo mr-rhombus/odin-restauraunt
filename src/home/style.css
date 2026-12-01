@@ -1,7 +1,6 @@
 .home-img {
   display: flex;
   justify-content: center;
-  margin-bottom: 50px;
 }
 
 .home-card {
@@ -29,7 +28,7 @@ blockquote p::after {
   margin: 5px 0;
 }
 
-.locations h2 {
+.margin-sm > * {
   margin: 5px 0;
 }
 
