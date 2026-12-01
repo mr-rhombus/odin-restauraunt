@@ -37,11 +37,15 @@ function render() {
 
   // Locations
   const locationsDiv = document.createElement("div");
-  locationsDiv.classList.add("home-card", "flex-col", "margin-sm");
+  locationsDiv.classList.add("home-card", "margin-sm");
+  contentDiv.appendChild(locationsDiv);
+
+  const locationsContent = document.createElement("div");
+  locationsContent.classList.add("flex-col");
+
   const locHdr = document.createElement("h2");
   locHdr.textContent = "Locations";
   locationsDiv.appendChild(locHdr);
-  contentDiv.appendChild(locationsDiv);
 
   const loc1 = document.createElement("div");
   loc1.classList.add("location");
@@ -51,7 +55,7 @@ function render() {
   const loc1Region = document.createElement("p");
   loc1Region.textContent = "Kanto Region";
   loc1.appendChild(loc1Region);
-  locationsDiv.appendChild(loc1);
+  locationsContent.appendChild(loc1);
 
   const loc2 = document.createElement("div");
   loc2.classList.add("location");
@@ -61,7 +65,9 @@ function render() {
   const loc2Region = document.createElement("p");
   loc2Region.textContent = "Kanto Region";
   loc2.appendChild(loc2Region);
-  locationsDiv.appendChild(loc2);
+  locationsContent.appendChild(loc2);
+
+  locationsDiv.appendChild(locationsContent);
 
   // Hours
   const hrsDiv = document.createElement("div");
