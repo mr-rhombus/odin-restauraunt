@@ -23,3 +23,7 @@ button {
 button:hover {
   background-color: #eff2f2;
 }
+
+button.is-active {
+  background-color: #eff2f2;
+}
