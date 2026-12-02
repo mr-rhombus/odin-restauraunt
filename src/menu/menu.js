@@ -4,6 +4,9 @@ import moomooCapreseImg from "../../assets/moomoo_caprese_salad.png";
 import crossChopImg from "../../assets/cross_chop_salad.png";
 import grassKnotImg from "../../assets/grass_knot_salad_wrap.png";
 import fancyAppleImg from "../../assets/fancy_apple_curry.png";
+import dreamEaterImg from "../../assets/dream_eater_curry.png";
+import infernoCornImg from "../../assets/inferno_corn_curry.png";
+import bounceUdonImg from "../../assets/bounce_curry.png";
 
 const contentDiv = document.querySelector(".content");
 
@@ -60,6 +63,27 @@ function render() {
       fancyAppleImg,
       "Fancy Apple Curry",
       "A simple curry that lets the natural sweetness of its apples shine",
+    ),
+  );
+  curryDiv.appendChild(
+    addMeal(
+      dreamEaterImg,
+      "Dream Eater Butter Curry",
+      "The ingredients in this curry all share a connection to deep sleep",
+    ),
+  );
+  curryDiv.appendChild(
+    addMeal(
+      infernoCornImg,
+      "Inferno Corn Keema Curry",
+      "This curry's infernal spiciness kicks in after the sweetness of the corn",
+    ),
+  );
+  curryDiv.appendChild(
+    addMeal(
+      bounceUdonImg,
+      "Bounce Curry Udon",
+      "The burst of flavor from the spices bring excitement, but be careful not to splash curry on yourself",
     ),
   );
 
