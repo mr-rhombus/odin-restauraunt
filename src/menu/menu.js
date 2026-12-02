@@ -1,8 +1,9 @@
 import "./style.css";
-import mixedSaladImg from "../assets/mixed_salad.png";
-import moomooCapreseImg from "../assets/moomoo_caprese_salad.png";
-import crossChopImg from "../assets/cross_chop_salad.png";
-import grassKnotImg from "../assets/grass_knot_salad_wrap.png";
+import mixedSaladImg from "../../assets/mixed_salad.png";
+import moomooCapreseImg from "../../assets/moomoo_caprese_salad.png";
+import crossChopImg from "../../assets/cross_chop_salad.png";
+import grassKnotImg from "../../assets/grass_knot_salad_wrap.png";
+import fancyAppleImg from "../../assets/fancy_apple_curry.png";
 
 const contentDiv = document.querySelector(".content");
 
@@ -46,6 +47,21 @@ function render() {
   );
 
   // Curries
+  const curryDiv = document.createElement("div");
+  curryDiv.classList.add("meals-section");
+  contentDiv.appendChild(curryDiv);
+
+  const curryHdr = document.createElement("h2");
+  curryHdr.textContent = "Curries";
+  curryDiv.appendChild(curryHdr);
+
+  curryDiv.appendChild(
+    addMeal(
+      fancyAppleImg,
+      "Fancy Apple Curry",
+      "A simple curry that lets the natural sweetness of its apples shine",
+    ),
+  );
 
   // Desserts
 }
