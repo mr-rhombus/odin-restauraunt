@@ -13,13 +13,27 @@ function render() {
   saladHdr.textContent = "Salads";
   saladDiv.appendChild(saladHdr);
 
+  saladDiv.appendChild(
+    addMeal(
+      mixedSaladImg,
+      "Mixed Salad",
+      "It's a basic salad, what more can I say?",
+    ),
+  );
+
+  // Curries
+
+  // Desserts
+}
+
+function addMeal(imgSrc, name, description) {
   const mealDiv = document.createElement("div");
   mealDiv.classList.add("meal");
 
   const mealPicDiv = document.createElement("div");
   mealPicDiv.classList.add("meal-pic");
   const mealPic = document.createElement("img");
-  mealPic.src = mixedSaladImg;
+  mealPic.src = imgSrc;
   mealPicDiv.appendChild(mealPic);
   mealDiv.appendChild(mealPicDiv);
 
@@ -27,19 +41,16 @@ function render() {
   mealInfoDiv.classList.add("meal-info");
   const mealName = document.createElement("div");
   mealName.classList.add("meal-name");
-  mealName.textContent = "Meal";
+  mealName.textContent = name;
   mealInfoDiv.appendChild(mealName);
   const mealDescription = document.createElement("div");
   mealDescription.classList.add("meal-description");
-  mealDescription.textContent = "meal desc";
+  mealDescription.textContent = description;
   mealInfoDiv.appendChild(mealDescription);
 
   mealDiv.appendChild(mealInfoDiv);
-  saladDiv.appendChild(mealDiv);
 
-  // Curries
-
-  // Desserts
+  return mealDiv;
 }
 
 export { render };
