@@ -2,15 +2,19 @@
   width: 90%;
 }
 
+.meals-section h2 {
+  margin-bottom: 0;
+}
+
 .meal {
   display: flex;
   align-items: center;
+  gap: 10px;
 }
 
 .meal-pic {
-  width: 150px;
-  height: 150px;
   overflow: hidden;
+  flex: 0 0 150px;
 }
 
 .meal-pic img {
