@@ -4,7 +4,7 @@ import { render as renderMenu } from "./menu/menu.js";
 import "./style.css";
 
 renderNav();
-renderHome();
+
 const homeBtn = document.querySelector("nav button#home");
 homeBtn.classList.toggle("is-active");
 
