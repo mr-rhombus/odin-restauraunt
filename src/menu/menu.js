@@ -1,5 +1,8 @@
 import "./style.css";
 import mixedSaladImg from "../assets/mixed_salad.png";
+import moomooCapreseImg from "../assets/moomoo_caprese_salad.png";
+import crossChopImg from "../assets/cross_chop_salad.png";
+import grassKnotImg from "../assets/grass_knot_salad_wrap.png";
 
 const contentDiv = document.querySelector(".content");
 
@@ -18,6 +21,27 @@ function render() {
       mixedSaladImg,
       "Mixed Salad",
       "It's a basic salad, what more can I say?",
+    ),
+  );
+  saladDiv.appendChild(
+    addMeal(
+      moomooCapreseImg,
+      "Moomoo Caprese Salad",
+      "A basic salad containing only cheese, tomatoes, and a splash of oil",
+    ),
+  );
+  saladDiv.appendChild(
+    addMeal(
+      crossChopImg,
+      "Cross Chop Salad",
+      "A chopped salad delicately made with fine repeated cuts",
+    ),
+  );
+  saladDiv.appendChild(
+    addMeal(
+      grassKnotImg,
+      "Grass Knot Salad Wrap",
+      "A hefty wrap filled with fresh vegetables. Together with the ginger sauce, they go down in no time",
     ),
   );
 
