@@ -18,6 +18,7 @@ function render() {
   contentDiv.appendChild(descriptionDiv);
 
   const p1 = document.createElement("div");
+  p1.classList.add("overview-text");
   p1.textContent =
     "Have you ever seen a Snorlax in the wild blocking your path? Did it infuriate you that your adventure was cut short on behalf of such a glutton? What if instead you could share in the spoils that Snorlax holds so dearly? Now you can with a taste of our delicious offerings here at the Snorlax Cafe!";
   descriptionDiv.appendChild(p1);

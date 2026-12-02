@@ -11,6 +11,13 @@
 
 .home-card {
   width: 80%;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.overview-text {
+  font-size: 1.2em;
 }
 
 blockquote p {
