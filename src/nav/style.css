@@ -16,14 +16,21 @@ button {
   padding: 20px;
   width: 100%;
   text-align: center;
+  border: 1px solid transparent;
+  border-style: solid solid none solid;
   border-radius: 20px 20px 0 0;
   font-size: 1.6rem;
 }
 
 button:hover {
-  background-color: #eff2f2;
+  border: 1px solid #2b2623;
+  border-style: solid solid none solid;
 }
 
 button.is-active {
-  background-color: #eff2f2;
+  background-color: #2b2623;
+  border: 1px solid #2b2623;
+  border-style: solid solid none solid;
+  font-weight: 600;
+  color: #e6a13a;
 }

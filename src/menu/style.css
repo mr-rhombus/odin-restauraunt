@@ -27,4 +27,9 @@
 .meal-name {
   font-size: 1.5rem;
   font-weight: 500;
+  color: #2f5d6b;
+}
+
+.meal-description {
+  color: #2b2623;
 }
