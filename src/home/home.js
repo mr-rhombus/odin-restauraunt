@@ -79,16 +79,19 @@ function render() {
   hrsHdr.textContent = "Hours of Slumber";
   hrsDiv.appendChild(hrsHdr);
 
+  const hrsContent = document.createElement("div");
+  hrsDiv.appendChild(hrsContent);
+
   const weekdayHrs = document.createElement("p");
   weekdayHrs.classList.add("margin-sm");
   weekdayHrs.textContent =
     "Mon - Fri: Literally always, good luck chowing with bro";
-  hrsDiv.appendChild(weekdayHrs);
+  hrsContent.appendChild(weekdayHrs);
   const weekendHrs = document.createElement("p");
   weekendHrs.classList.add("margin-sm");
   weekendHrs.textContent =
     "Sat - Sun: Lol you thought this would be different?";
-  hrsDiv.appendChild(weekendHrs);
+  hrsContent.appendChild(weekendHrs);
 }
 
 export { render };
