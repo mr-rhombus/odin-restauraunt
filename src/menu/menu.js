@@ -7,6 +7,10 @@ import fancyAppleImg from "../../assets/fancy_apple_curry.png";
 import dreamEaterImg from "../../assets/dream_eater_curry.png";
 import infernoCornImg from "../../assets/inferno_corn_curry.png";
 import bounceUdonImg from "../../assets/bounce_curry.png";
+import chocolateCakeImg from "../../assets/chocolate_cake.png";
+import donutsImg from "../../assets/soy_donuts.png";
+import macaronsImg from "../../assets/macarons.png";
+import eclairImg from "../../assets/eclair.png";
 
 const contentDiv = document.querySelector(".content");
 
@@ -88,6 +92,42 @@ function render() {
   );
 
   // Desserts
+  const dessertDiv = document.createElement("div");
+  dessertDiv.classList.add("meals-section");
+  contentDiv.appendChild(dessertDiv);
+
+  const dessertHdr = document.createElement("h2");
+  dessertHdr.textContent = "Desserts";
+  dessertDiv.appendChild(dessertHdr);
+
+  dessertDiv.appendChild(
+    addMeal(
+      chocolateCakeImg,
+      "Sweet Scent Chocolate Cake",
+      "A simple curry that lets the natural sweetness of its apples shine",
+    ),
+  );
+  dessertDiv.appendChild(
+    addMeal(
+      donutsImg,
+      "Huge Power Soy Donuts",
+      "Soy donuts fried to crisp perfection. They're bodybuilders' friends",
+    ),
+  );
+  dessertDiv.appendChild(
+    addMeal(
+      macaronsImg,
+      "Flower Gift Macarons",
+      "These macarons are perfect to give as a gift - they always make the recipient smile",
+    ),
+  );
+  dessertDiv.appendChild(
+    addMeal(
+      eclairImg,
+      "Clodsire Eclair",
+      "A generously filled, bitter eclair with a cheery Clodsire design",
+    ),
+  );
 }
 
 function addMeal(imgSrc, name, description) {
