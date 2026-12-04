@@ -1,4 +1,4 @@
-import bannerImg from "../../assets/snorlax_cafe.jpeg";
+import bannerImg from "../../assets/snorlax_cafe_logo.jpeg";
 import "./style.css";
 
 const contentDiv = document.querySelector(".content");
